@@ -1,0 +1,5 @@
+﻿{
+  Name: TestName,
+  Count: 42,
+  StatusEnum: Inactive
+}
